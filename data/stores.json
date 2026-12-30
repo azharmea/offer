@@ -1,0 +1,10 @@
+{
+"panda":{"x":"Panda","r":"بنده","c":"#0E7A3E"},
+"othaim":{"x":"Al Othaim","r":"العثيم","c":"#C8102E"},
+"lulu":{"x":"Lulu","r":"لولو","c":"#2F6B2F"},
+"nesto":{"x":"Nesto","r":"نستو","c":"#B4470B","nx":"The leaflet says no bulk purchases. Offers of the Train Mall branch, Aziziyah.","nr":"مكتوب في النشرة: لا يباع بالجملة. عروض فرع ترين مول، العزيزية."},
+"alwafa":{"x":"Al Wafa","r":"الوفاء","c":"#6A3FA0","nx":"The leaflet says no bulk purchases. Exit 16, Khurais Mall and Shola Mall.","nr":"مكتوب في النشرة: لا يباع بالجملة. مخرج 16، خريص مول، شعلة مول."},
+"tamimi":{"x":"Tamimi","r":"التميمي","c":"#9A6A00"},
+"bindawood":{"x":"BinDawood","r":"بن داود","c":"#00707A"},
+"carrefour":{"x":"Carrefour","r":"كارفور","c":"#1F4FA8"}
+}
