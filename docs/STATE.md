@@ -11,6 +11,8 @@ Cloudflare Worker + static files + একটা Durable Object (`Store`)। buil
 2. নতুন মালের তিন নাম ও `a` `products.json`-এ দিন।
 3. `npm test` পাস হলে তবেই push।
 
+নির্ধারিত কাজ "সৌদি অফার অ্যাপ হালনাগাদ" প্রতি বুধবার দুপুর ১:৩৮-এ (রিয়াদ) এটা নিজে করে, প্রথমবার ০৬/০১/২০২৭। শুধু `offers.json`, `archive/` আর `products.json` বদলায়; একই তথ্য Claude-এর "সৌদি অফার" অ্যাপেও দেয়।
+
 ## নিয়ম
 - Nasim POS-এর সাথে কোনো সংযোগ নেই, থাকবেও না।
 - `SETUP_CODE` শুধু Cloudflare Secret-এ। চ্যাট, ছবি বা repo-তে নয়।
@@ -20,5 +22,5 @@ Cloudflare Worker + static files + একটা Durable Object (`Store`)। buil
 
 ## বাকি
 - টাকা নিয়ে গ্রাহক নেওয়ার আগে repo Private করা (এখন Public, দাম ও `mine.json` সবাই পড়তে পারে)।
-- বুধবারের নির্ধারিত কাজ যেন এই repo-ও হালনাগাদ করে (মালিকের অনুমতি লাগবে)।
+- Cloudflare-এ চালু করা: Workers & Pages-এ এই repo যুক্ত করা (Worker-এর নাম `offer`), তারপর `SETUP_CODE` Secret বসানো ও মালিকের অ্যাকাউন্ট খোলা। মালিক নিজে করবেন।
 - Open Food Facts খোঁজা আসল ফোনে পরীক্ষা করা বাকি।
